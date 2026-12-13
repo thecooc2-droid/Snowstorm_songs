@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Слушай песни метели — визуальная новелла</title>
+  <meta name="description" content="Официальный сайт визуальной новеллы «Слушай песни метели»: персонажи, галерея, дневник разработки. Тёплый ноябрь без снега, мокрый асфальт и хардкорная романтика.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Редкий мокрый снег, идущий над всей страницей (чистый CSS) -->
+  <div class="snow-layer snow-layer--far" aria-hidden="true"></div>
+  <div class="snow-layer snow-layer--near" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">❄</span>
+        <span class="logo-text">Слушай песни метели</span>
+      </a>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#top">Главная</a></li>
+          <li><a class="nav-link" href="#about">О новелле</a></li>
+          <li><a class="nav-link" href="#characters">Персонажи</a></li>
+          <li><a class="nav-link" href="#gallery">Галерея</a></li>
+          <li><a class="nav-link" href="#devlog">Дневник разработки</a></li>
+          <li><a class="nav-link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="button button--small" href="#subscribe">Следить за релизом</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Блок 1. Баннер -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-kicker">визуальная новелла в разработке</p>
+        <h1 class="hero-title">Слушай песни метели</h1>
+        <p class="hero-lead">
+          Сибирский город, тёплый ноябрь без снега, лужи под натриевыми фонарями
+          и парень по имени Клауд, который ещё не знает, чем кончится эта зима.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#about">Узнать больше</a>
+          <a class="button button--ghost" href="#characters">К персонажам</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 2. О новелле -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">О новелле</h2>
+        <div class="about-grid">
+          <figure class="about-figure">
+            <img src="images/gallery-4.jpg" alt="Вид из окна общежития на вечерний сибирский город в бесснежный ноябрь">
+            <figcaption>Красноярск, ноябрь. Снега почти нет — только лужи и свет.</figcaption>
+          </figure>
+          <div class="about-text">
+            <p>
+              «Слушай песни метели» — хардкорная романтика о простом парне в простом городе.
+              Никакой магии, никаких избранных: только университет, ночная чебуречная,
+              стихи Бориса Рыжего, Буковски за барной стойкой и чёрная «приора» —
+              билет на свободу, купленный за три месяца смен до пяти утра.
+            </p>
+            <p>
+              Каждое решение здесь имеет вес. Можно остаться на смене до рассвета,
+              а можно уехать в никуда — главное, чтобы к утру лужи под фонарями
+              снова отражали тёплый свет, а где-то оставалось кому слушать песни метели.
+            </p>
+            <blockquote class="quote">
+              «А зачем её посещать, когда я не видел ещё даже своей?» — так говорил Клауд
+              про другие страны. Вся его география — от общаги до чебуречной и обратно.
+            </blockquote>
+            <ul class="about-facts">
+              <li><span class="fact-label">Жанр:</span> хардкорная романтика, повседневность</li>
+              <li><span class="fact-label">Сеттинг:</span> Сибирь, тёплый бесснежный ноябрь 2026 года</li>
+              <li><span class="fact-label">Движок:</span> Ren'Py (планируется)</li>
+              <li><span class="fact-label">Статус:</span> пролог в разработке</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 3. Персонажи (каталог карточек) -->
+    <section class="section section--alt" id="characters">
+      <div class="container">
+        <h2 class="section-title">Персонажи</h2>
+        <p class="section-subtitle">
+          Город держится не на героях, а на тех, кто работает ночью. Знакомьтесь — каждый
+          из них когда-нибудь переступит порог чебуречной.
+        </p>
+        <div class="card-grid">
+          <article class="card">
+            <img class="card-img" src="images/char-cloud.jpg" alt="Силуэт Клауда в свете ночного фонаря, арт в разработке">
+            <div class="card-body">
+              <h3 class="card-title">Клауд</h3>
+              <p class="card-role">Протагонист · 19 лет · официант</p>
+              <p class="card-text">
+                Поступил в шестнадцать, к третьему курсу потерял смысл в учёбе и нашёл его
+                в ночных сменах, Буковски и чёрной «приоре». Любит всех животных и всех людей —
+                и это, пожалуй, его единственная и самая опасная суперсила.
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="images/char-admin.jpg" alt="Тёмный силуэт администратора за стойкой чебуречной, арт в разработке">
+            <div class="card-body">
+              <h3 class="card-title">Администратор</h3>
+              <p class="card-role">Хозяин ночной чебуречной</p>
+              <p class="card-text">
+                Держит заведение, где Клауд остаётся один до пяти утра. Говорит мало, платит
+                честно и, кажется, знает об этом городе больше, чем все местные новости вместе взятые.
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="images/char-mate.jpg" alt="Силуэт одногруппницы на ночной автобусной остановке под снегом, арт в разработке">
+            <div class="card-body">
+              <h3 class="card-title">Одногруппница</h3>
+              <p class="card-role">Однокурсница · работает там же</p>
+              <p class="card-text">
+                Именно от неё Клауд услышал про работу официантом. Учится днём, исчезает вечером.
+                У неё есть причина спешить на последний автобус — и Клауд пока не знает какая.
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-img" src="images/char-neighbor.jpg" alt="Силуэт соседа по парте за университетской партой у окна, арт в разработке">
+            <div class="card-body">
+              <h3 class="card-title">Сосед по парте</h3>
+              <p class="card-role">Однокурсник · кричит про зарплату</p>
+              <p class="card-text">
+                Тот самый, что пообещал не вернуться в чебуречную, пока ему не выплатят зарплату.
+                Возможно, когда-нибудь его слова станут сюжетным поворотом. Пока он просто кричит.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 4. Галерея -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <h2 class="section-title">Галерея</h2>
+        <p class="section-subtitle">
+          Концепт-заглушки будущих фонов: город, который дышит лужами и светом фонарей.
+          Финальные арты появятся по мере разработки.
+        </p>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/gallery-1.jpg" alt="Пустая ночная автобусная остановка «Университет» в редком мокром снегу">
+            <figcaption>Остановка «Университет»</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-2.jpg" alt="Интерьер ночной чебуречной в тёплом тусклом свете">
+            <figcaption>Чебуречная, три часа ночи</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-3.jpg" alt="Чёрная «приора» под одиноким фонарём на мокрой улице">
+            <figcaption>Чёрная «приора» Клауда</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-4.jpg" alt="Вид из окна общежития на вечерние огни города, на подоконнике кружка с паром">
+            <figcaption>Вид из общаги, ноябрь</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 5. Дневник разработки -->
+    <section class="section section--alt" id="devlog">
+      <div class="container">
+        <h2 class="section-title">Дневник разработки</h2>
+        <p class="section-subtitle">
+          Записки из-за кулис: как рождается новелла о городе, в котором почти не идёт снег.
+        </p>
+        <div class="devlog-list">
+          <article class="devlog-entry">
+            <p class="devlog-date">12 ноября 2026</p>
+            <h3 class="devlog-title">Ноябрь без снега</h3>
+            <p class="devlog-text">
+              Зафиксировали сеттинг: Сибирь, 2026 год, аномально тёплый ноябрь. Снег идёт редко
+              и сразу тает, зато лужи под фонарями стали главным визуальным мотивом проекта.
+              Написали первый набросок синопсиса на салфетке из чебуречной — пока держимся за неё.
+            </p>
+          </article>
+          <article class="devlog-entry">
+            <p class="devlog-date">18 ноября 2026</p>
+            <h3 class="devlog-title">Клауд впервые заговорил</h3>
+            <p class="devlog-text">
+              Протагонист изначально был «просто парнем», но после сцены в баре — с Буковски,
+              пальцами и обещанием высушить девочек как губки — поняли, что он живой. Сцена ушла
+              в черновик пролога почти без правок.
+            </p>
+          </article>
+          <article class="devlog-entry">
+            <p class="devlog-date">25 ноября 2026</p>
+            <h3 class="devlog-title">Чебуречная как сердце города</h3>
+            <p class="devlog-text">
+              Собрали референсы интерьера: формические столы, старая касса, тёплая лампа
+              и окно, за которым всегда мокрая улица. Это место, где будут пересекаться
+              все линии сюжета — решено считать его локацией номер один.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 6. Почему стоит ждать -->
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">Почему стоит ждать</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <p class="feature-number" aria-hidden="true">01</p>
+            <h3 class="feature-title">Хардкорные выборы</h3>
+            <p class="feature-text">
+              Без индикаторов «правильности» и сохранений на каждом шагу. Сказал глупость —
+              живи с последствиями до конца акта.
+            </p>
+          </div>
+          <div class="feature">
+            <p class="feature-number" aria-hidden="true">02</p>
+            <h3 class="feature-title">Город из луж и фонарей</h3>
+            <p class="feature-text">
+              Мокрый асфальт, натриевый свет, панельки в тумане. Каждая локация рисуется
+              под настроение ноября, а не под открыточный снег.
+            </p>
+          </div>
+          <div class="feature">
+            <p class="feature-number" aria-hidden="true">03</p>
+            <h3 class="feature-title">Живая проза</h3>
+            <p class="feature-text">
+              Диалоги в духе Рыжего и Буковски: сольные монологи в три часа ночи, тишина
+              между репликами и романтика без розовых очков.
+            </p>
+          </div>
+          <div class="feature">
+            <p class="feature-number" aria-hidden="true">04</p>
+            <h3 class="feature-title">Метель в наушниках</h3>
+            <p class="feature-text">
+              Эмбиент из шума дождя, скрипа снега под шинами и далёких поездов. Саундтрек
+              пишется параллельно сценарию — как второй слой повествования.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 7. Призыв к действию -->
+    <section class="cta" id="subscribe">
+      <div class="container cta-inner">
+        <h2 class="cta-title">Песни метели ещё не допеты</h2>
+        <p class="cta-text">
+          Новелла в активной разработке. Следите за прогрессом в дневнике разработки —
+          и первыми услышите, когда выпадет первый настоящий снег.
+        </p>
+        <a class="button" href="#devlog">Читать дневник разработки</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a class="logo logo--footer" href="#top">
+          <span class="logo-mark" aria-hidden="true">❄</span>
+          <span class="logo-text">Слушай песни метели</span>
+        </a>
+        <p class="footer-note">
+          Независимая визуальная новелла о тёплом ноябре, лужах и людях,
+          которые работают ночью.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">Разделы</h2>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="#about">О новелле</a></li>
+          <li><a class="footer-link" href="#characters">Персонажи</a></li>
+          <li><a class="footer-link" href="#gallery">Галерея</a></li>
+          <li><a class="footer-link" href="#devlog">Дневник разработки</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">Контакты</h2>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="mailto:DemonicVirgin@mail.ru">DemonicVirgin@mail.ru</a></li>
+          <li><a class="footer-link" href="tel:+73912555116699">+7 (391) 255-51-16-699</a></li>
+          <li>г. Красноярск, пр. Мира, 82, общежитие № 7</li>
+          <li>Чебуречная на углу работает до 5:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 «Слушай песни метели». Все права защищены. Снег — по настроению.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
